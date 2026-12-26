@@ -1,4 +1,5 @@
 <div align="center">
+  
 ### Software Engineer — business platforms, operational systems and AI-powered products
 
 [Website](https://yagasaki.vercel.app) · [About](https://yagasaki.vercel.app/about) · [LinkedIn](https://www.linkedin.com/in/andersonmarlon) · [X](https://twitter.com/yagasaki7k) · [Email](mailto:yagasakiwanderlust@proton.me)
