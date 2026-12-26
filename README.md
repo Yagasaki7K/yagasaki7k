@@ -1,73 +1,79 @@
-<table width="100%">
-  <tr>
-    <td width="400">
-      <img src="https://pbs.twimg.com/media/HNKT3aFW8AAEoih?format=jpg&name=large" width="400" height="auto" alt="Night City - Cyberpunk 2077">
-    </td>
-    <td valign="top">
-      <h1>Yagasaki7K</h1>
-      <p><strong>software engineer & cyber security (wip) focused on reseach, pentest, scalable architectures & AI</strong></p>
-      <p>
-        specialist in process optimization – reducing execution times by up to 35% (Next.js/Go @ MeuBoi) and increasing conversions by 28% (Typescript/Python @ Astriia) through AI and payment integrations (Stripe/LiraPay).
-      </p>
-      <p>
-        I'm a programmer and cyber security too (wip), passionate about building robust high‑performance systems. my work spans modern web applications, distributed backends, API integrations, AI, and real‑time systems. I constantly seek to combine performance, best practices, and creative solutions to solve real‑world problems.
-      </p>
-      <ul>
-        <li>currently exploring <strong>Go Lang</strong> and <strong>Cybersecurity</strong>.</li>
-        <li>ask me about <strong>Node.js</strong>, <strong>Next.js</strong>, <strong>TypeScript</strong>, <strong>Prompt Engineer</strong>, and <strong>payment integrations</strong>.</li>
-        <li>I believe well‑written code is the best documentation.</li>
-      </ul>
-      <h4>Technologies</h4>
-      <ul>
-        <li><strong>Languages</strong>: JavaScript, TypeScript, Python, Go</li>
-        <li><strong>Frameworks</strong>: React, Next.js, Node.js, NestJS, Express, Fastify, Elysia.js</li>
-        <li><strong>Databases & ORMs</strong>: Prisma, PostgreSQL, MySQL, Supabase, Firebase</li>
-        <li><strong>Platforms & Tools</strong>: Docker, Vercel, GitHub Actions, Serverless, Google Cloud</li>
-        <li><strong>Testing</strong>: Jest, Storybook, Node:test, Bun:test</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-## Featured Projects
+# Anderson "Yagasaki" Marlon
 
-| Project                                                                         | What I built                                                                                                                                                                                                                                                                  |
-| ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [**PakeHub**](https://github.com/Yagasaki7K/app-pakehub)                          | Pake Application Hub is a community catalog of desktop applications generated from web applications. The project packages useful websites as installable Windows, Linux, and macOS applications, so they can be opened from the desktop without keeping another browser tab pinned. |
-| [**RDVNC2000**](https://github.com/Yagasaki7K/app-RDVNC2000)                          | R-DVNC2000 is a Progressive Web App (PWA) that replaces your device's camera app with a fully simulated early-2000s digital camcorder. It captures your camera feed, runs it through a custom WebGL shader in real time, and records the processed result to a downloadable video file — all without a native app, a backend, or any server-side processing. |
-| [**WakeOnLan**](https://ygskwan.vercel.app/)                          | A responsive React app that discovers devices through a local network relay and sends Wake-on-LAN packets. The browser and Android WebView cannot read ARP neighbors or send UDP broadcasts themselves, so the relay must run on a computer or always-on device connected to the same LAN. |
-| [**cartilha/campinasfighters**](https://cartilha.campinasfighters.com.br/)                          | cartilha/campinas-fighters is a Next.js web application that serves as a study guide for World Taekwondo (WTF) students. |
-| [**Cerberus**](https://qcerberus.vercel.app/)                          | Cerberus is a screen-sharing MVP that works directly between browsers. It uses **PeerJS Cloud** only for signaling and **WebRTC P2P** for media; there is no database, authentication, history, custom API, or media server. |
-| [**MeuBoi**](https://github.com/Yagasaki7K/app-meuboi)                          | A complete livestock management platform organized as a monorepo, with a .NET backend, Next.js frontend, PostgreSQL integration, authentication, domain/application/infrastructure layers, financial flows, ETL tooling, API contracts and dedicated technical documentation. |
-| [**Steamfolio**](https://github.com/Yagasaki7K/website-steamfolio)              | A Steam-inspired developer profile system that consumes GitHub data, calculates profile statistics, displays achievements and badges, and integrates external RSS content into an interactive interface.                                                                      |
-| [**Essentials**](https://github.com/Yagasaki7K/website-essentials)              | A web utility designed to centralize useful software, tools and applications when setting up or rebuilding a computer, turning scattered installation knowledge into a searchable interface.                                                                                  |
-| [**Findyourpet**](https://github.com/Yagasaki7K/website-findyourpet)            | A platform for reporting lost animals, finding pets, and connecting people for adoption. Built with Next.js, React, Firebase, maps, Styled Components and client-side interaction flows.                                                                                      |
-| [**Bun performance tests**](https://github.com/Yagasaki7K/bun-performancetests) | A runtime experiment comparing Node.js, Bun and Deno through compilation and execution tests, including mathematical workloads and Next.js project generation tests.                                                                                                          |
-| [**Bun ping monitor**](https://github.com/Yagasaki7K/bun-pingmonitor)           | A lightweight networking utility built with Bun for monitoring latency and packet loss.                                                                                                                                                                                       |
-| [**website/portfolio**](https://github.com/Yagasaki7K/website-yagasaki)                  | My personal web platform, built as a continuously evolving playground for modern Next.js, React, Styled Components, animations, Markdown, RSS, SEO, PDF generation and other web technologies.                                                                                |
+### Software Engineer — business platforms, operational systems and AI-powered products
 
-> See more on my [GitHub profile](https://github.com/Yagasaki7K) and [personal website](https://yagasaki.vercel.app).
+[Website](https://yagasaki.vercel.app) · [About](https://yagasaki.vercel.app/about) · [LinkedIn](https://www.linkedin.com/in/andersonmarlon) · [X](https://twitter.com/yagasaki7k) · [Email](mailto:yagasakiwanderlust@proton.me)
 
-## Areas of Interest
+</div>
 
-- Fullstack web architecture
-- Event‑driven and distributed systems
-- APIs and backend infrastructure
-- Developer tools and automation
-- Real‑time systems and messaging platforms
-- Scalable web applications, AI software and system design
-- Automation using .yaml (Github Actions), Python, WhatsApp API and Telegram Bot
+I build software that supports real business operations, working across frontend, backend and product engineering — from system architecture and API design to delivery, documentation and maintainability.
 
-## Where to find me
+My experience includes financial systems, WhatsApp automation with AI, payment integrations, livestock management platforms and SaaS products.
 
-- **Website**: [yagasaki.vercel.app](https://yagasaki.vercel.app)
-- **LinkedIn**: [Anderson Marlon](https://www.linkedin.com/in/andersonmarlon)
-- **Twitter**: [@yagasaki7k](https://twitter.com/yagasaki7k)
-- **Discord**: [Join my community](https://discord.gg/jhSepmE7nN)
-- **Email**: [yagasakiwanderlust@proton.me](mailto:yagasakiwanderlust@proton.me)
+## What I do
+
+- **Business platforms and operational systems** — dashboards, management systems and internal tools designed around real workflows.
+- **AI-powered products and automation** — conversational workflows, WhatsApp Business integrations and process automation.
+- **APIs and backend architecture** — contracts, documentation, ETL pipelines and scalable services.
+- **Web applications and PWAs** — responsive, performant interfaces, including offline-first experiences for field operations.
+- **Payments and integrations** — Stripe, webhooks and third-party APIs connected into reliable product flows.
+
+## Engineering highlights
+
+- Led the end-to-end development of a livestock management platform covering cattle registration, genealogy, financial operations and herd management, with offline-first PWA capabilities and real-time analytics.
+- Designed and developed AI-powered customer interaction workflows integrating OpenAI and the WhatsApp Business API, with Stripe-based subscription payments.
+- Built chatbot and customer-routing systems for financial and communication platforms, including Dialogflow, Rocket.Chat and WhatsApp-based checkout flows.
+- Designed API contracts and technical documentation with Swagger and Docusaurus, and built ETL and data migration pipelines.
+- Founder of **Kalify Inc** (2018), a Brazilian open-source community with mentorship, Scrum-based squads and collaborative projects.
+- CTO and co-founder of **Engide**, and owner of **Kindred Software**, focused on software development, web applications and digital solutions.
+- Software Engineer, Administrative Coordinator and Taekwondo black belt coach at **Campinas Fighters**, building systems for athletes, students and social projects in partnership with the Campinas municipal government.
+
+## Core stack
+
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, Go |
+| Frontend | Next.js, React, Vite, React Native, Tailwind CSS, Styled Components, SASS |
+| Backend | Node.js, Bun.js, NestJS, Express, Fastify, Elysia.js, .NET |
+| Data | PostgreSQL, Supabase, Firebase, MySQL, SQLite, Prisma, Hasura |
+| Architecture | REST APIs, API design, system design, clean architecture, DDD, ETL pipelines, technical documentation |
+| DevOps and tools | Docker, Vercel, GitHub Actions, CI/CD, serverless, Google Cloud, Git |
+| Testing | Jest, Storybook, Node:test, Bun:test |
+| Design | Figma, Adobe XD, Photoshop, UX/UI |
+
+Currently exploring Go and cybersecurity research (web and API), alongside prompt engineering and applied AI.
+
+## Featured projects
+
+| Project | Description |
+| --- | --- |
+| [Steamfolio](https://github.com/Yagasaki7K/website-steamfolio) | A customizable, Steam-inspired developer portfolio built with Bun, React and Vite. |
+| [Web Essentials](https://github.com/Yagasaki7K/website-essentials) | A searchable catalog of utilities, extensions and applications for setting up or rebuilding a computer. |
+| [PakeHub](https://github.com/Yagasaki7K/app-pakehub) | A community catalog that packages useful websites as installable desktop and mobile applications. |
+| [FindYourPet](https://github.com/Yagasaki7K/website-findyourpet) | A platform for reporting lost animals, finding pets and connecting people for adoption. |
+| [Liquid Glass](https://github.com/Yagasaki7K/feature-liquidglass) | An Apple-style liquid glass effect in the browser, with HTML/CSS and Next.js + Styled Components versions. |
+| [Personal website](https://github.com/Yagasaki7K/website-yagasaki) | My personal web platform and playground for Next.js, React, Styled Components, animation, Markdown, RSS and SEO. |
+
+More projects, experiments and open-source work are available across my [GitHub profile](https://github.com/Yagasaki7K).
+
+## Areas of interest
+
+Full-stack web architecture · distributed and event-driven systems · APIs and backend infrastructure · developer tools and automation · real-time and messaging platforms · applied AI · system design
+
+## Contact
+
+- Website: [yagasaki.vercel.app](https://yagasaki.vercel.app)
+- LinkedIn: [Anderson Marlon](https://www.linkedin.com/in/andersonmarlon)
+- X: [@yagasaki7k](https://twitter.com/yagasaki7k)
+- Discord: [Kalify Inc community](https://discord.gg/jhSepmE7nN)
+- Email: [yagasakiwanderlust@proton.me](mailto:yagasakiwanderlust@proton.me)
 
 ---
 
-*If you like my work, feel free to follow me or contribute to any project. Let's build something awesome together!*
+<div align="center">
 
+Based in Campinas, Brazil. Open to building reliable products with teams that care about architecture, performance and real-world impact.
 
+</div>
