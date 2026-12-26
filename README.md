@@ -1,22 +1,22 @@
 <div align="center">
   
-### Software Engineer — business platforms, operational systems and AI-powered products
+### Software Engineer - business platforms, operational systems and AI-powered products
 
 [Website](https://yagasaki.vercel.app) · [About](https://yagasaki.vercel.app/about) · [LinkedIn](https://www.linkedin.com/in/andersonmarlon) · [X](https://twitter.com/yagasaki7k) · [Email](mailto:yagasakiwanderlust@proton.me)
 
 </div>
 
-I build software that supports real business operations, working across frontend, backend and product engineering — from system architecture and API design to delivery, documentation and maintainability.
+I build software that supports real business operations, working across frontend, backend and product engineering - from system architecture and API design to delivery, documentation and maintainability.
 
-My experience includes financial systems, WhatsApp automation with AI, payment integrations, livestock management platforms and SaaS products — work that has taken me from customer-facing interfaces to the APIs, data pipelines and operational rules behind them. I have built subscription and checkout flows with Stripe, conversational and customer-routing systems on the WhatsApp Business API, and management platforms used in real day-to-day operations, including offline-first experiences for field teams. Across these projects, the common thread is turning complex business workflows into software that is documented, maintainable and ready to evolve.
+My experience includes financial systems, WhatsApp automation with AI, payment integrations, livestock management platforms and SaaS products - work that has taken me from customer-facing interfaces to the APIs, data pipelines and operational rules behind them. I have built subscription and checkout flows with Stripe, conversational and customer-routing systems on the WhatsApp Business API, and management platforms used in real day-to-day operations, including offline-first experiences for field teams. Across these projects, the common thread is turning complex business workflows into software that is documented, maintainable and ready to evolve.
 
 ## What I do
 
-- **Business platforms and operational systems** — dashboards, management systems and internal tools designed around real workflows.
-- **AI-powered products and automation** — conversational workflows, WhatsApp Business integrations and process automation.
-- **APIs and backend architecture** — contracts, documentation, ETL pipelines and scalable services.
-- **Web applications and PWAs** — responsive, performant interfaces, including offline-first experiences for field operations.
-- **Payments and integrations** — Stripe, webhooks and third-party APIs connected into reliable product flows.
+- **Business platforms and operational systems** - dashboards, management systems and internal tools designed around real workflows.
+- **AI-powered products and automation** - conversational workflows, WhatsApp Business integrations and process automation.
+- **APIs and backend architecture** - contracts, documentation, ETL pipelines and scalable services.
+- **Web applications and PWAs** - responsive, performant interfaces, including offline-first experiences for field operations.
+- **Payments and integrations** - Stripe, webhooks and third-party APIs connected into reliable product flows.
 
 ## Engineering highlights
 
@@ -72,6 +72,6 @@ Full-stack web architecture · distributed and event-driven systems · APIs and 
 
 <div align="center">
 
-Based in Campinas, Brazil, and working remotely with teams and clients beyond it. Open to building reliable products with teams that care about architecture, performance and real-world impact — from early product decisions and system design to delivery, documentation and long-term maintainability. I value clear communication, pragmatic engineering and software that solves real operational problems, not just demos.
+Based in Campinas, Brazil, and working remotely with teams and clients beyond it. Open to building reliable products with teams that care about architecture, performance and real-world impact - from early product decisions and system design to delivery, documentation and long-term maintainability. I value clear communication, pragmatic engineering and software that solves real operational problems, not just demos.
 
 </div>
